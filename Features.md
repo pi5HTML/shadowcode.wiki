@@ -1,3 +1,5 @@
+## ShadowCode
+
 ### Auto Analysis
 This page will automatically work out messages, all you do is past the encrypted message in and it will try all possible ways of decrypting it and show the top 3 that match to the inbuilt word base. It dose not matter if it has been encrypted twice or a simple shift, it will work it out, even if it is keyword, but you do need to provide the keyword for keyword to work. 
 
@@ -19,4 +21,5 @@ This is the most basic encryption method, all you do is type your message and pr
 ### Rail Fence
 This is the hardest to solve without a tool. All it dose is simply puts the message zig zaging across lines (rails, you can have up to 10) and it reads from left to right along each rail and puts the letters in that order. It is used the same as shift.
 
-(this page is a work in progress) 
+### History Log
+These are simply a record of everything you do on ShadowCode. It is saved to the RAM, so it dose not get sent anywhere, but you can chose to save history to you hard drive and how much you want saved.
