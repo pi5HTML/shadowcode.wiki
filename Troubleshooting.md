@@ -1,3 +1,5 @@
+## ShadowCode
+
 ### **Errors — what they mean and what to do:**
 
 ### _Cipher text / Plain text cannot be empty._
