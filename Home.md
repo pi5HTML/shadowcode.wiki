@@ -14,5 +14,4 @@ It has:
 ## Pages
 
 - [[Features]]
-- [[Troubleshooting]]
 - [[Versions]]
