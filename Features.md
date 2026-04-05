@@ -25,4 +25,4 @@ This is the hardest to solve without a tool. All it dose is simply puts the mess
 This is a simple Glyph, which means that letters become symbols. This specific one is only in shadowcode, but because it is symbols, it dose not work with shift and things, and it can become annoying and buggy in the dual tab, so currently dual encryption and decryption is not supported.
 
 ### History Log
-These are simply a record of everything you do on ShadowCode. It is saved to the RAM, so it dose not get sent anywhere, but you can chose to save history to you hard drive and how much you want saved.
+These are simply a record of everything you do on ShadowCode. It is saved to the RAM, so it dose not get sent anywhere, but you can chose to save history to you hard drive and how many entries you want saved.
