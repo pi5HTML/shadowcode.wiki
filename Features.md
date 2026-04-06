@@ -3,6 +3,9 @@
 ### Auto Analysis
 This page will automatically work out messages, all you do is past the encrypted message in and it will try all possible ways of decrypting it and show the top 3 that match to the inbuilt word base. It dose not matter if it has been encrypted twice or a simple shift, it will work it out, even if it is keyword, but you do need to provide the keyword for keyword to work. 
 
+### Keyless Vigenère
+You past in any Vigenère encryption where you don’t know the key and it will try all possibilities and work it out for you, this can take a long time depending on how long the keyword is.
+
 ### Dual Encrypt
 You can chose two ciphers for it to use to encrypt the text. Simply chose the two ciphers, fill in the values if they are needed, and press encrypt and your message will be encrypted twice. This will still work in the auto tab, it will just take longer to work it out.
 
