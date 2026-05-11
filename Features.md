@@ -24,6 +24,9 @@ This is the most basic encryption method, all you do is type your message and pr
 ### Rail Fence
 This is the hardest to solve without a tool. All it dose is simply puts the message zig zaging across lines (rails, you can have up to 10) and it reads from left to right along each rail and puts the letters in that order. It is used the same as shift.
 
+### file encryption
+This is a simple tab that will let you do the same thing you do with text, to a file, it makes the file fully unreadble to a computer and can be decrypted as well.
+
 ### ShadowGlyph
 This is a simple Glyph, which means that letters become symbols. This specific one is only in shadowcode, but because it is symbols, it dose not work with shift and things, and it can become annoying and buggy in the dual tab, so currently dual encryption and decryption is not supported.
 
