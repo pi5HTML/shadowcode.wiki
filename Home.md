@@ -1,16 +1,16 @@
 Welcome to the ShadowCode wiki!
 
-ShadowCode is a single HTML file, no extra stuff needed. 
+ShadowCode is a single HTML file for encrypting and decryption, no extra stuff needed. 
 
-ShadowCode is an advanced encryption and decryption html file, it is easy to use and dose everything for you from encrypting a simple message to being able to work out what a 5000+ word message says when you have no idea how it is encrypted. It needs nothing to run as well, most computers can run it, needing very little CPU and next to no RAM for messages, the file encryption can get heavy on 1GB+ files.
+I made Shadowcode because i wanted a encryption and decryption HTML that was easy to use, runs with low system load and just works, no need to navigate complex UI. Shadowcode is just like a website: tabs and menus with clear instructions, i am focused on UX and would love your feedback on this project to help me make it better.
 
-It has:
+Shadowcode has:
 - Multiple classical ciphers
-- Automatic cipher detection
+- Automatic cipher decryption
 - File support
-- Dual encryption
-- Message history
-- Simple UI
+- Dual encryption/decryption
+- Encryption with lots of diffident ciphers 
+- Simple and easy to use UI
 
 ## Pages
 
