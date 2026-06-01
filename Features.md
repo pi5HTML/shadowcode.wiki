@@ -6,6 +6,9 @@ This page will automatically work out messages, all you do is past the encrypted
 ### Keyless Vigenère
 You past in any Vigenère encryption where you don’t know the key and it will try all possibilities and work it out for you, this can take a long time depending on how long the keyword is.
 
+### Multi-Cipher Matrix
+This is a tab where you can select 6 ciphers and see all 6 update in real time as you type.
+
 ### Dual Encrypt
 You can chose two ciphers for it to use to encrypt the text. Simply chose the two ciphers, fill in the values if they are needed, and press encrypt and your message will be encrypted twice. This will still work in the auto tab, it will just take longer to work it out.
 
@@ -26,6 +29,9 @@ This is the hardest to solve without a tool. All it dose is simply puts the mess
 
 ### file encryption
 This is a simple tab that will let you do the same thing you do with text, to a file, it makes the file fully unreadble to a computer and can be decrypted as well.
+
+### Morse code
+This is the very basic well know Morse code fully supported in dual and auto, only works as a second layer in dual.
 
 ### ShadowGlyph
 This is a simple Glyph, which means that letters become symbols. This specific one is only in shadowcode, but because it is symbols, it dose not work with shift and things, and it can become annoying and buggy in the dual tab, so currently dual encryption and decryption is not supported.
